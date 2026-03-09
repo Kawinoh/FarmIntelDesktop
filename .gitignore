@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+backend/.venv/
+backend/data/store.json
+__pycache__/
+*.pyc
